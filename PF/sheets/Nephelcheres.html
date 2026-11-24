@@ -119,6 +119,7 @@
 				<a href="https://2e.aonprd.com/Skills.aspx?ID=6">Diplomacy</a>
 				<small>5 cha, 8 prf, 18 lvl, <u title="Druid's Crown">2 item</u></small>
 				<div class="circumstancialBonus" title="Glad-Hand">Make a first impression immediately; if you fail, take a minute to retry.</div>
+				<div class="circumstancialBonus" title="Pristine Epaulets">1/day &mdash; On fumble, <u>reroll</u>.</div>
 			</li>
 			<li>
 				<strong>31</strong>
@@ -188,9 +189,9 @@
 				<small>0 int, 2 prf, 18 lvl</small>
 			</li>
 			<li class="br">
-				<strong>26</strong>
+				<strong>27</strong>
 				<a href="https://2e.aonprd.com/Skills.aspx?ID=8">Warfare Lore</a>
-				<small>0 int, 8 prf, 18 lvl</small>
+				<small>0 int, 8 prf, 18 lvl, <u title="Pristine Epaulets">1 item</u></small>
 			</li>
 			<li class="circumstancialBonus" title="Academia, Steeped in History"><u>+2 circ</u> to Recall Knowledge related to Magaambya.</li>
 			<li class="circumstancialBonus" title="Academia, Branch Influence"><u>+2 circ</u> to interact with Rain-Scribes / Tempest-Sun.</li>
@@ -215,9 +216,9 @@
 					<div class="circumstancialBonus" title="Toughness"><u>+1</u> to stabilize.</div>
 				</li>
 				<li class="br">
-					<strong>39</strong>
+					<strong>40</strong>
 					<b>AC</b>
-					<small>10, 4 dex, 4 prf, 18 lvl, <u title="1 armor, 2 Potency rune">3 item</u></small>
+					<small>10, 4 dex, 4 prf, 18 lvl, <u title="1 armor, 3 Potency rune">4 item</u></small>
 				</li>
 				<li>
 					<strong>30</strong>
@@ -527,7 +528,8 @@
 			<li><a data-bulk="1" href="https://2e.aonprd.com/Equipment.aspx?ID=2700">Adventurer's Pack</a></li>
 			<li><a class="worn" data-bulk="1" href="https://2e.aonprd.com/Equipment.aspx?ID=2727">Healer's Tools, Expanded</a></li>
 
-			<li class="gold" onclick="alert(`Total carried: ${[...document.querySelectorAll('[data-bulk]')].reduce((a, e) => a + 10*parseFloat(e.dataset.bulk), 0)/10} Bulk.`)">1,899 <b>GP</b></li>
+			<li class="gold" onclick="alert(`Total carried: ${[...document.querySelectorAll('[data-bulk]')].reduce((a, e) => a + 10*parseFloat(e.dataset.bulk), 0)/10} Bulk.`)">18 <b>GP</b></li>
+			<li><small>I owe Natalya 800gp.</small></li>
 		</ul>
 		<ul id="magicItemsWrapper">
 			<li><a class="invested" href="https://2e.aonprd.com/Equipment.aspx?ID=3086">Handwraps of Mighty Blows</a></li>
@@ -536,10 +538,10 @@
 			<li><a class="invested" data-bulk=".1" href="https://2e.aonprd.com/Equipment.aspx?ID=1050">Collar of the Eternal Bond</a></li>
 			<li><a class="invested" data-bulk=".1" href="https://2e.aonprd.com/Equipment.aspx?ID=2335">Druid's Crown</a></li>
 			<li><a class="invested" data-bulk=".1" href="https://2e.aonprd.com/Equipment.aspx?ID=3092">Living Mantle</a></li>
+			<li><a class="invested" data-bulk=".1" href="https://2e.aonprd.com/Equipment.aspx?ID=3975">Pristine Epaulets</a></li>
 			<li>G.<a class="invested" href="https://2e.aonprd.com/Equipment.aspx?ID=3102">Retrieval Belt</a></li>
 			<li><a class="invested" href="https://2e.aonprd.com/Equipment.aspx?ID=2224">Wildwood Ink</a></li>
 			<li>G.<a data-bulk="1" href="https://2e.aonprd.com/Equipment.aspx?ID=3035">Animal Staff</a></li>
-			<li>G.<a data-bulk=".1" href="https://2e.aonprd.com/Equipment.aspx?ID=1451">Twilight Lantern</a></li>
 		</ul>
 
 		<ul id="inventory">
@@ -556,7 +558,7 @@
 
 			<!--Armors-->
 			<li class="br">
-				<a class="invested" data-bulk="1" href="https://2e.aonprd.com/Armor.aspx?ID=28">Leaf Weave Armor</a> +2 G.<a href="https://2e.aonprd.com/Equipment.aspx?ID=2786">Resilient</a>
+				<a class="invested" data-bulk="1" href="https://2e.aonprd.com/Armor.aspx?ID=28">Leaf Weave Armor</a> +3 G.<a href="https://2e.aonprd.com/Equipment.aspx?ID=2786">Resilient</a>
 				— G.<a href="https://2e.aonprd.com/Equipment.aspx?ID=2790">Invisibility</a> &amp; Mo.<a href="https://2e.aonprd.com/Equipment.aspx?ID=1252">Dread</a>
 				<small>light, 1 armor, 0 str, 4 dex.</small>
 				<div class="circumstancialBonus">2× <a href="https://2e.aonprd.com/Equipment.aspx?ID=512">Snapleaf</a> <small><span class="reaction">Interact</span> →
@@ -604,7 +606,6 @@
 					<tr><td><a href="https://2e.aonprd.com/Equipment.aspx?ID=3083">Eye of Fortune</a></td>					<td>13</td>	<td>2,700$</td></tr>
 					<tr><td>G.<a href="https://2e.aonprd.com/Equipment.aspx?ID=2847">Shock Weapon Rune</a></a></td>			<td>15</td>	<td>+6,000$</td></tr>
 					<tr><td>Ma.<a href="https://2e.aonprd.com/Equipment.aspx?ID=2644">Rooting Weapon Rune</a></td>			<td>15</td>	<td>+6,140$</td></tr>
-					<tr><td><a href="https://2e.aonprd.com/Equipment.aspx?ID=2785">Potency++ Armor Rune</a></td>			<td>18</td>	<td>+19,500$</td></tr>
 					<tr><td>G.<a href="https://2e.aonprd.com/Equipment.aspx?ID=3092">Living Mantle</a></td>					<td>18</td>	<td>+20,000$</td></tr>
 					<tr><td>Ma.<a href="https://2e.aonprd.com/Equipment.aspx?ID=749">Staff of Nature's Vengeance</a></td>	<td>18</td>	<td>+24,000$</td></tr>
 					<tr><td><a href="https://2e.aonprd.com/Equipment.aspx?ID=2829">Striking++ Weapon Rune</a></a></td>		<td>19</td>	<td>+30,000$</td></tr>
