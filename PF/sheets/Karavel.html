@@ -8,7 +8,7 @@
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://greytyphoon.space/PF/sheets/Karavel.html" />
 	<meta property="og:image" content="https://i.pinimg.com/originals/ca/b3/71/cab371153f10408d3871cb9432158bc3.jpg" />
-	<meta property="og:description" content="The Daggerheart character sheet for Karavel Loren, a 2nd-level infernis seraph." name="description">
+	<meta property="og:description" content="The Daggerheart character sheet for Karavel Loren, a 3rd-level infernis seraph." name="description">
 	<title>Grey's Seraph</title>
 	<link rel="stylesheet" href="../system/pfCharacter.css">
 	<style>
@@ -49,7 +49,7 @@
 			</dl>
 			<dl id="subheader" class="charInfo">
 				<dt>Class</dt>
-				<dd><a href="https://daggerheartsrd.com/classes/seraph/">Seraph</a> 2</dd>
+				<dd><a href="https://daggerheartsrd.com/classes/seraph/">Seraph</a> 3 <button class="condensed noprint" style="float:right" onclick="document.getElementById('build-info').showModal()">Details</button></dd>
 				<dd class="archetype"><a href="https://daggerheartsrd.com/subclasses/winged-sentinel/">Winged Sentinel</a></dd>
 
 				<dt>Ancestry</dt>
@@ -68,6 +68,7 @@
 				<dd><a href="https://daggerheartsrd.com/abilities/bare-bones/">Bare Bones</a> <small>L1 Valor Ability, R0</small></dd>
 				<dd><a href="https://daggerheartsrd.com/abilities/bolt-beacon/">Bolt Beacon</a> <small>L1 Splendor Spell, R1</small></dd>
 				<dd><a href="https://daggerheartsrd.com/abilities/body-basher/">Body Basher</a> <small>L2 Valor Ability, R1</small></dd>
+				<dd><a href="https://daggerheartsrd.com/abilities/second-wind/">Second Wind</a> <small>L3 Splendor Ability, R2</small></dd>
 			</dl>
 		</section>
 
@@ -76,21 +77,23 @@
 
 		<section class="row">
 			<ul class="summations">
-				<li title="Seraph">
-					<strong>9</strong>
+				<li title="Seraph, L3">
+					<strong>10</strong>
 					<b>Evasion</b>
+					<small>L3</small>
 				</li>
 				<li title="Bare Bones:11/24 + level, improves every tier">
-					<strong>13</strong>
-					<b>Threshold</b>; 26 <b>Severe</b>
+					<strong>14</strong>
+					<b>Threshold</b>; 27 <b>Severe</b>
 				</li>
 				<li title="Bare Bones: 3 + str">
 					<strong>6</strong>
 					<b>Armor</b> ○ ○ ○ ○ ○ ○ <small><a href="https://daggerheartsrd.com/abilities/bare-bones/">Bare Bones</a></small>
 				</li>
-				<li title="Seraph">
-					<strong>7</strong>
-					<b>HP</b> ○ ○ ○ ○ ○ ○ ○
+				<li title="Seraph, L3">
+					<strong>8</strong>
+					<b>HP</b> ○ ○ ○ ○ ○ ○ ○ ○
+					<small>L3</small>
 				</li>
 				<li>
 					<strong>2</strong>
@@ -146,7 +149,7 @@
 
 			<div>
 				<h2><a href="https://daggerheartsrd.com/communities/seaborne/">Know the Tide</a> <b>○ ○</b></h2>
-				<p>When rolling with Fear, gain a Tide token <small>max <u title="2 level">2</u>.</small>
+				<p>When rolling with Fear, gain a Tide token <small>max <u title="3 level">3</u>.</small>
 					Before you make an action roll, you can spend <b>N</b> Tide tokens to add <b>+N</b> to the roll.
 					<small>At the end of each session, clear all unspent tokens.</small></p>
 
@@ -157,6 +160,10 @@
 
 				<h2><a href="https://daggerheartsrd.com/ancestries/halfling/">Internal Compass</a></h2>
 				<p>When rolling a 1 on your Hope Die, reroll it.</p>
+
+				<h2><a href="https://daggerheartsrd.com/abilities/second-wind/">Second Wind</a> <b>1/rest</b></h2>
+				<p>When you land an attack, clear <u>1 HP or 3 stress</u>.<br>
+					If it had Hope, a Close ally clears <u>1 HP or 3 stress</u> too.</p>
 			</div>
 		</section>
 
@@ -176,6 +183,45 @@
 			</ul>
 		</section>
 	</div>
+
+	<dialog id="build-info" class="info" onclick="if (event.target.nodeName === 'DIALOG') close();">
+		<b onclick="parentNode.close();">✖</b>
+		<section class="row">
+			<dl class="charInfo">
+				<dt>lvl 2</dt>
+				<dd>Increase Strength, Presence</dd>
+				<dd>Increase Agility, Finesse</dd>
+				<dt>lvl 3</dt>
+				<dd>Increase HP</dd>
+				<dd>Increase Evasion</dd>
+				<dt>lvl 4</dt>
+				<dd>Increase HP</dd>
+				<dd>Increase Instinct, Knowledge</dd>
+			</dl>
+
+			<dl class="charInfo">
+				<dt>lvl 5</dt>
+				<dd>Increase Strength, Presence</dd>
+				<dd>Increase Subclass</dd>
+				<dt>lvl 6</dt>
+				<dd>Increase Proficiency</dd>
+				<dt>lvl 7</dt>
+				<dd>Increase HP</dd>
+				<dd>Increase Evasion</dd>
+			</dl>
+
+			<dl class="charInfo">
+				<dt>lvl 8</dt>
+				<dd>Increase Strength, Presence</dd>
+				<dd>Increase Subclass</dd>
+				<dt>lvl 9</dt>
+				<dd>Increase Proficiency</dd>
+				<dt>lvl 10</dt>
+				<dd>Increase HP</dd>
+				<dd>Increase Evasion</dd>
+			</dl>
+		</section>
+	</dialog>
 
 	<dialog id="large-picture" class="gallery" onclick="if (event.target.nodeName === 'DIALOG') close();">
 		<b onclick="parentNode.close();">✖</b>

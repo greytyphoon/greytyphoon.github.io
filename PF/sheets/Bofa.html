@@ -8,7 +8,7 @@
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://greytyphoon.space/PF/sheets/Bofa.html" />
 	<meta property="og:image" content="https://i.pinimg.com/1200x/a3/ca/3a/a3ca3adf88ce65e490f00aa9bf0656e3.jpg" />
-	<meta property="og:description" content="The Daggerheart character sheet for Bofa Tarako, a 2nd-level drakona druid." name="description">
+	<meta property="og:description" content="The Daggerheart character sheet for Bofa Tarako, a 3rd-level drakona druid." name="description">
 	<title>Grey's Druid</title>
 	<link rel="stylesheet" href="../system/pfCharacter.css">
 	<style>
@@ -50,7 +50,7 @@
 			</dl>
 			<dl id="subheader" class="charInfo">
 				<dt>Class</dt>
-				<dd><a href="https://daggerheartsrd.com/classes/druid/">Druid</a> 2</dd>
+				<dd><a href="https://daggerheartsrd.com/classes/druid/">Druid</a> 3 <button class="condensed noprint" style="float:right" onclick="document.getElementById('build-info').showModal()">Details</button></dd>
 				<dd class="archetype"><a href="https://daggerheartsrd.com/subclasses/warden-of-renewal/">Warden of Renewal</a></dd>
 
 				<dt>Ancestry</dt>
@@ -69,6 +69,7 @@
 				<dd><a href="https://daggerheartsrd.com/abilities/gifted-tracker/">Gifted Tracker</a> <small>L1 Sage Ability, R0</small></dd>
 				<dd><a href="https://daggerheartsrd.com/abilities/vicious-entangle/">Vicious Entangle</a> <small>L1 Sage Spell, R1</small></dd>
 				<dd><a href="https://daggerheartsrd.com/abilities/cinder-grasp/">Cinder Grasp</a> <small>L2 Arcana Spell, R1</small></dd>
+				<dd><a href="https://daggerheartsrd.com/abilities/counterspell/">Counterspell</a> <small>L3 Arcana Spell, R2</small></dd>
 			</dl>
 		</section>
 
@@ -84,16 +85,17 @@
 					<div class="circumstancialBonus" title="Gifted Tracker"><u>+1</u> vs foes you tracked.</div>
 				</li>
 				<li title="Gambeson: 7/16 + level">
-					<strong>9</strong>
-					<b>Threshold</b>; 18 <b>Severe</b>
+					<strong>10</strong>
+					<b>Threshold</b>; 19 <b>Severe</b>
 				</li>
 				<li title="Gambeson">
 					<strong>4</strong>
 					<b>Armor</b> ○ ○ ○ ○ <small><a href="https://daggerheartsrd.com/armor/improved-gambeson-armor/">Improved Gambeson</a></small>
 				</li>
 				<li title="Druid">
-					<strong>6</strong>
-					<b>HP</b> ○ ○ ○ ○ ○ ○
+					<strong>8</strong>
+					<b>HP</b> ○ ○ ○ ○ ○ ○ ○ ○
+					<small>L3, L3</small>
 				</li>
 				<li>
 					<strong>2</strong>
@@ -161,7 +163,7 @@
 
 			<div>
 				<h2><a href="https://daggerheartsrd.com/communities/seaborne/">Know the Tide</a> <b>○ ○</b></h2>
-				<p>When you roll with Fear, gain a Tide token <small>max <u title="2 level">2</u>.</small>
+				<p>When you roll with Fear, gain a Tide token <small>max <u title="3 level">3</u>.</small>
 					Before you make an action roll, you can spend <b>N</b> Tide tokens to add <b>+N</b> to the roll.
 					<small>At the end of each session, clear all unspent tokens.</small></p>
 
@@ -170,10 +172,29 @@
 
 				<h2><a href="https://daggerheartsrd.com/classes/druid/">Wildtouch</a></h2>
 				<p>You can perform harmless, subtle effects that involve nature.</p>
+
+				<h2 class="reaction"><a href="https://daggerheartsrd.com/abilities/counterspell/">Counterspell</a></h2>
+				<p>Roll with <b>Ins</b>. On a success, counter an effect, then place this card in the vault.</p>
 			</div>
 		</section>
 
+		<hr>
 		<section>
+			<h2>Background Questions</h2>
+			<ul class="condensed list">
+				<li>Why was the community you grew up in so reliant on nature and its creatures?</li>
+				<li>Who was the first wild animal you bonded with? Why did your bond end?</li>
+				<li>Who has been trying to hunt you down? What do they want from you?</li>
+			</ul>
+			<h2>Connections</h2>
+			<ul class="condensed list">
+				<li>What did you confide in me that makes me leap into danger for you every time?</li>
+				<li>What animal do I say you remind me of?</li>
+				<li>What affectionate nickname have you given me?</li>
+			</ul>
+		</section>
+
+		<section class="newPage">
 			<h2>Beastform Options</h2>
 			<table id="beastform-options">
 				<tr>
@@ -314,23 +335,46 @@
 				</tr>
 			</table>
 		</section>
-
-		<hr>
-		<section>
-			<h2>Background Questions</h2>
-			<ul class="condensed list">
-				<li>Why was the community you grew up in so reliant on nature and its creatures?</li>
-				<li>Who was the first wild animal you bonded with? Why did your bond end?</li>
-				<li>Who has been trying to hunt you down? What do they want from you?</li>
-			</ul>
-			<h2>Connections</h2>
-			<ul class="condensed list">
-				<li>What did you confide in me that makes me leap into danger for you every time?</li>
-				<li>What animal do I say you remind me of?</li>
-				<li>What affectionate nickname have you given me?</li>
-			</ul>
-		</section>
 	</div>
+
+	<dialog id="build-info" class="info" onclick="if (event.target.nodeName === 'DIALOG') close();">
+		<b onclick="parentNode.close();">✖</b>
+		<section class="row">
+			<dl class="charInfo">
+				<dt>lvl 2</dt>
+				<dd>Increase Strength, Instinct</dd>
+				<dd>Increase Evasion</dd>
+				<dt>lvl 3</dt>
+				<dd>Increase HP</dd>
+				<dd>Increase HP</dd>
+				<dt>lvl 4</dt>
+				<dd>Increase Agility, Finesse</dd>
+				<dd>Increase Presence, Knowledge</dd>
+			</dl>
+
+			<dl class="charInfo">
+				<dt>lvl 5</dt>
+				<dd>Increase Strength, Instinct</dd>
+				<dd>Increase Subclass</dd>
+				<dt>lvl 6</dt>
+				<dd>Increase Proficiency</dd>
+				<dt>lvl 7</dt>
+				<dd>Increase HP</dd>
+				<dd>Increase Evasion</dd>
+			</dl>
+
+			<dl class="charInfo">
+				<dt>lvl 8</dt>
+				<dd>Increase Strength, Instinct</dd>
+				<dd>Increase Subclass</dd>
+				<dt>lvl 9</dt>
+				<dd>Increase Proficiency</dd>
+				<dt>lvl 10</dt>
+				<dd>Increase HP</dd>
+				<dd>Increase Evasion</dd>
+			</dl>
+		</section>
+	</dialog>
 
 	<dialog id="large-picture" class="gallery" onclick="if (event.target.nodeName === 'DIALOG') close();">
 		<b onclick="parentNode.close();">✖</b>
